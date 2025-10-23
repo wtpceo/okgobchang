@@ -53,8 +53,8 @@ export default function Hero() {
           </h1>
           <p className="text-xl md:text-2xl mb-6 leading-relaxed">
             안녕하세요!<br />
-            기존 '<span className="text-primary font-bold">앗싸곱창</span>'에서<br />
-            새롭게 찾아온 '<span className="text-primary font-bold">오케이곱창</span>'입니다.
+            기존 &apos;<span className="text-primary font-bold">앗싸곱창</span>&apos;에서<br />
+            새롭게 찾아온 &apos;<span className="text-primary font-bold">오케이곱창</span>&apos;입니다.
           </p>
           <p className="text-lg md:text-xl mb-8 leading-relaxed">
             <span className="font-bold">안산야채곱창 맛집</span>을 찾으신다면<br />
