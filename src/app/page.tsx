@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import NewHero from "@/components/NewHero";
+import KeyFeatures from "@/components/KeyFeatures";
 import FranchiseSuccess from "@/components/FranchiseSuccess";
 import BrandStrength from "@/components/BrandStrength";
 import Menu from "@/components/Menu";
@@ -16,6 +17,7 @@ export default function Home() {
       <Header />
       <main>
         <NewHero />
+        <KeyFeatures />
         <FranchiseSuccess />
         <BrandStrength />
         <Menu />

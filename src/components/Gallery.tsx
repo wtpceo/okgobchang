@@ -7,18 +7,14 @@ export default function Gallery() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const images = [
-    "/images/KakaoTalk_20250909_151118891_01.jpg",
-    "/images/KakaoTalk_20250909_151118891_02.jpg",
-    "/images/KakaoTalk_20250909_151118891_03.jpg",
-    "/images/KakaoTalk_20250909_151118891_04.jpg",
-    "/images/KakaoTalk_20250909_151118891_05.jpg",
-    "/images/KakaoTalk_20250909_151118891_06.jpg",
-    "/images/KakaoTalk_20250909_151118891_07.jpg",
-    "/images/KakaoTalk_20250909_151118891_10.jpg",
-    "/images/KakaoTalk_20250909_151118891_11.jpg",
-    "/images/KakaoTalk_20250909_151118891_12.jpg",
-    "/images/KakaoTalk_20250909_151118891_13.jpg",
-    "/images/KakaoTalk_20250909_151118891_14.jpg",
+    "/images/gallery-1.jpg",
+    "/images/gallery-2.jpg",
+    "/images/gallery-3.jpg",
+    "/images/gallery-4.jpg",
+    "/images/gallery-5.jpg",
+    "/images/gallery-6.jpg",
+    "/images/gallery-7.jpg",
+    "/images/gallery-8.jpg",
   ];
 
   return (

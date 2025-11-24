@@ -10,33 +10,45 @@ export default function BrandStrength() {
         "빠른 회전율로 오래된 재료 절대 사용 안함",
         "신선도가 곧 맛의 차이"
       ],
-      icon: "🥩",
+      icon: (
+        <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      ),
       color: "primary"
     },
     {
       number: "02",
       title: "특제 양념의 비밀",
-      subtitle: "잡내 제로, 고소함 100%",
+      subtitle: "잡내 없이 깔끔한 맛",
       description: [
         "오랜 연구로 완성한 특제 양념 레시피",
         "곱창 본연의 고소함을 살리는 조리법",
-        "매콤하면서도 깊은 맛의 조화",
-        "한 번 맛보면 잊을 수 없는 그 맛"
+        "대중적인 입맛을 사로잡은 깊은 맛",
+        "높은 재방문율을 이끄는 핵심 경쟁력"
       ],
-      icon: "🌶️",
+      icon: (
+        <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+        </svg>
+      ),
       color: "secondary"
     },
     {
       number: "03",
       title: "검증된 운영 노하우",
-      subtitle: "앗싸곱창 시절부터의 경험",
+      subtitle: "안정적인 수익 구조",
       description: [
-        "15년 이상 축적된 운영 노하우",
-        "수많은 단골 고객의 신뢰",
-        "안산 월피동 대표 맛집으로 입소문",
-        "주변 모임 장소로 선호되는 명소"
+        "15년 이상 축적된 현장 운영 시스템",
+        "효율적인 동선과 인력 관리 노하우",
+        "지역 랜드마크 맛집으로 성장한 저력",
+        "안정적인 매출을 위한 마케팅 지원"
       ],
-      icon: "⭐",
+      icon: (
+        <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+        </svg>
+      ),
       color: "accent"
     },
   ];
@@ -53,16 +65,16 @@ export default function BrandStrength() {
       <div className="container-custom relative z-10">
         {/* Header */}
         <div className="text-center mb-20">
-          <span className="inline-block bg-primary/20 text-primary-light px-6 py-2 rounded-full text-sm font-bold mb-6">
-            브랜드 핵심 가치
+          <span className="inline-block bg-primary/20 text-primary-light px-6 py-2 rounded-full text-sm font-bold mb-6 tracking-wide">
+            CORE VALUE
           </span>
-          <h2 className="text-4xl md:text-5xl font-black mb-6">
-            <span className="text-secondary">오케이곱창</span>이<br />
-            특별한 이유
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+            <span className="text-white">성공을 이끄는</span><br />
+            <span className="text-secondary">3가지 핵심 경쟁력</span>
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            단순한 곱창집이 아닌, 성공이 검증된<br />
-            프랜차이즈 브랜드입니다
+          <p className="text-lg text-gray-400 max-w-2xl mx-auto font-light">
+            오케이곱창은 타협하지 않는 원칙과 노하우로<br />
+            지속 가능한 성공을 약속합니다.
           </p>
         </div>
 
@@ -71,40 +83,40 @@ export default function BrandStrength() {
           {strengths.map((strength, index) => (
             <div
               key={index}
-              className="bg-white/5 backdrop-blur-sm rounded-3xl p-10 md:p-12 border border-white/10 hover:bg-white/10 transition-all duration-300 group"
+              className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 md:p-10 border border-white/10 hover:border-primary/50 transition-all duration-500 group"
             >
               <div className="flex flex-col md:flex-row gap-8 items-start">
                 {/* Number */}
-                <div className="flex-shrink-0">
-                  <div className="text-7xl font-black text-primary/30 group-hover:text-primary/50 transition-colors">
+                <div className="hidden md:block">
+                  <div className="text-6xl font-bold text-gray-800 group-hover:text-primary/30 transition-colors duration-500">
                     {strength.number}
                   </div>
                 </div>
 
                 {/* Content */}
-                <div className="flex-1">
-                  <div className="flex items-center gap-4 mb-4">
-                    <span className="text-5xl">{strength.icon}</span>
+                <div className="flex-1 w-full">
+                  <div className="flex items-center gap-4 mb-6">
+                    <div className={`p-3 rounded-xl bg-${strength.color}/10 text-${strength.color}`}>
+                      {strength.icon}
+                    </div>
                     <div>
-                      <h3 className="text-3xl font-black mb-2">
+                      <h3 className="text-2xl md:text-3xl font-bold text-white mb-1">
                         {strength.title}
                       </h3>
-                      <p className="text-secondary font-bold text-lg">
+                      <p className="text-gray-400 font-medium">
                         {strength.subtitle}
                       </p>
                     </div>
                   </div>
 
-                  <ul className="space-y-3">
+                  <div className="grid md:grid-cols-2 gap-4">
                     {strength.description.map((item, i) => (
-                      <li key={i} className="flex items-start gap-3 text-gray-300">
-                        <svg className="w-6 h-6 text-secondary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <span className="text-lg">{item}</span>
-                      </li>
+                      <div key={i} className="flex items-center gap-3 text-gray-300">
+                        <div className="w-1.5 h-1.5 rounded-full bg-secondary flex-shrink-0" />
+                        <span className="text-base">{item}</span>
+                      </div>
                     ))}
-                  </ul>
+                  </div>
                 </div>
               </div>
             </div>

@@ -5,10 +5,10 @@ export default function Menu() {
     {
       title: "대표 메뉴",
       items: [
-        { name: "곱창구이", image: "/images/KakaoTalk_20250909_151118891_04.jpg" },
-        { name: "순대", image: "/images/KakaoTalk_20250909_151118891_05.jpg" },
-        { name: "양념곱창", image: "/images/KakaoTalk_20250909_151118891_06.jpg" },
-        { name: "모듬구이", image: "/images/KakaoTalk_20250909_151118891_07.jpg" },
+        { name: "곱창구이", image: "/images/menu-gobchang.jpg" },
+        { name: "순대", image: "/images/menu-sundae.jpg" },
+        { name: "양념곱창", image: "/images/menu-seasoned.jpg" },
+        { name: "모듬구이", image: "/images/menu-assorted.jpg" },
       ],
     },
   ];
@@ -35,12 +35,12 @@ export default function Menu() {
                   key={itemIndex}
                   className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
                 >
-                  <div className="relative aspect-square">
+                  <div className="relative aspect-square overflow-hidden group">
                     <Image
                       src={item.image}
                       alt={item.name}
                       fill
-                      className="object-cover"
+                      className="object-cover group-hover:scale-110 transition-transform duration-500"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     />
                   </div>
@@ -59,9 +59,12 @@ export default function Menu() {
           </p>
           <a
             href="tel:031-405-0767"
-            className="inline-block text-2xl font-bold text-primary hover:text-primary-dark transition-colors"
+            className="inline-flex items-center gap-2 text-2xl font-bold text-primary hover:text-primary-dark transition-colors"
           >
-            📞 031-405-0767
+            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            031-405-0767
           </a>
         </div>
       </div>

@@ -75,7 +75,12 @@ export default function NewLocation() {
           <div className={`space-y-6 transition-all duration-700 delay-300 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
             <div className="bg-white rounded-3xl shadow-card p-10 border-2 border-gray-100 hover:shadow-premium hover:border-primary/20 transition-all duration-300">
               <h3 className="text-2xl font-black mb-8 flex items-center gap-3">
-                <span className="text-3xl">📍</span>
+                <span className="text-primary">
+                  <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </span>
                 매장 정보
               </h3>
               <div className="space-y-6">
@@ -148,20 +153,30 @@ export default function NewLocation() {
                 href="https://www.google.com/maps/search/?api=1&query=경기+안산시+상록구+월피동+506"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-gradient-to-r from-primary to-primary-dark text-white font-bold py-5 px-6 rounded-xl hover:shadow-premium transition-all duration-300 text-center transform hover:scale-105"
+                className="bg-gradient-to-r from-primary to-primary-dark text-white font-bold py-5 px-6 rounded-xl hover:shadow-premium transition-all duration-300 text-center transform hover:scale-105 flex items-center justify-center gap-2"
               >
-                🗺️ 구글 지도
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                </svg>
+                구글 지도
               </a>
               <a
                 href="tel:031-405-0767"
-                className="bg-gradient-to-r from-secondary to-secondary-dark text-white font-bold py-5 px-6 rounded-xl hover:shadow-premium transition-all duration-300 text-center transform hover:scale-105"
+                className="bg-gradient-to-r from-secondary to-secondary-dark text-white font-bold py-5 px-6 rounded-xl hover:shadow-premium transition-all duration-300 text-center transform hover:scale-105 flex items-center justify-center gap-2"
               >
-                📞 전화 걸기
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                전화 걸기
               </a>
             </div>
 
             <div className="bg-gradient-to-r from-primary/10 via-secondary/10 to-accent/10 border-2 border-primary/20 rounded-2xl p-8 text-center hover:shadow-lg transition-all duration-300">
-              <div className="text-2xl mb-3">🎉</div>
+              <div className="text-2xl mb-3 flex justify-center text-primary">
+                <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
               <p className="font-black text-gray-900 mb-2 text-lg">
                 안산야채곱창 맛집
               </p>
@@ -170,22 +185,6 @@ export default function NewLocation() {
                 <span className="font-bold text-primary">월피동곱창 · 상록구순대곱창</span> 전문점
               </p>
             </div>
-          </div>
-        </div>
-
-        {/* 주차 안내 */}
-        <div className={`mt-16 max-w-4xl mx-auto transition-all duration-700 delay-500 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="bg-white rounded-3xl shadow-card p-8 border-2 border-gray-100 text-center">
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <svg className="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
-              </svg>
-              <h3 className="text-xl font-black text-gray-900">주차 안내</h3>
-            </div>
-            <p className="text-gray-600 text-lg">
-              도로변 이용 가능
-              <span className="block text-sm text-gray-500 mt-2">(가게 전용 주차장 없음)</span>
-            </p>
           </div>
         </div>
       </div>
